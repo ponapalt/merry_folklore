@@ -1,0 +1,20 @@
+charset,Shift_JIS
+
+name,メリーさんの電話
+type,ghost
+craftman,[SSPBT/GL09]Team Merry=san Telephone
+craftmanw,[SSPBT/GL09]Team あなたの画面に居るの
+craftmanurl,http://ssp.shillest.net/
+
+sakura.name,メリー
+kero.name,デンワ仮面
+
+sstp.allowunspecifiedsend,1
+
+icon,icon.ico
+
+balloon,merry_denwa
+
+shiori,yaya.dll
+
+homeurl,http://ms.shillest.net/ghost/merry_folklore/

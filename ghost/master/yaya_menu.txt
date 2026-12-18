@@ -1,0 +1,318 @@
+//******************************************************************************
+// YAYA　ゴーストテンプレート
+// メニュー処理辞書
+//******************************************************************************
+
+OnSystemLoad.MOUSE
+{
+	right_click_side = 0
+}
+
+OnSystemUnload.MOUSE
+{
+	ERASEVAR('right_click_side')
+}
+
+//------------------------------------------------------------------------------
+//メインメニュー展開
+//------------------------------------------------------------------------------
+OpenMenu
+{
+	"\0\s[0]何かしら？"
+	"\0\s[0]%(username)、御用かしら？"
+	--
+	'\n\n[half]'
+	--
+	メニュー("なにか話して","Menu_AITALK") + '\n'
+	--
+	if ( STRLEN(SHIORI3FW.LastAITalk) > 0 ) {
+		メニュー("さっきの話は？","Menu_LASTTALK") + '\n'
+	}
+	else {
+		"\f[color,128,128,128]×さっきの話は？\f[color,default]" + '\n'
+	}
+	--
+	メニュー("名義変更","Menu_TELLNAME") + '\n'
+	--
+	メニュー("しゃべり頻度を変えて","Menu_TALKINTERVAL") + '\n\n[half]'
+	--
+	メニュー("×閉じる","Menu_CANCEL_NOTALK")
+}
+
+//------------------------------------------------------------------------------
+//メニュー選択タイムアウト
+//------------------------------------------------------------------------------
+選択肢時間切れ
+{
+	<<"
+	メ０８：優柔不断な人ね。
+	メ　　　：後ろに立って、代わりに選んであげようかしら。
+	イ１０：それは間違いなくご褒美だ。
+	メ１７０：もれなく呪いもついてくるわよ？
+	イ１００４：…それは御免被りたいな。
+	">>
+}
+
+
+//******************************************************************************
+//各項目の処理内容
+//******************************************************************************
+
+//---- 何か話して
+Menu_AITALK
+{
+	//---- 明示的にAIトーク開始を指示
+	"\C\![raise,OnAITalk]"
+}
+
+//---- さっきの話は
+Menu_LASTTALK
+{
+	SHIORI3FW.LastAITalk
+}
+
+//---- トーク頻度の調整
+Menu_TALKINTERVAL
+{
+	"\0\s[5]どのくらいがいいの？" + '\n\n[half]'
+	--
+	メニュー("うるさいくらい","Menu_TALKMAX") + '\n'
+	--
+	メニュー("ふつう","Menu_TALKNORMAL") + '\n'
+	--
+	メニュー("ゆったり","Menu_TALKPOOR") + '\n'
+	--
+	メニュー("自分から喋るな","Menu_TALKNONE") + '\n\n[half]'
+	--
+	メニュー("戻る","OpenMenu") + '\n'
+}
+
+//---- トーク頻度
+Menu_TALKMAX
+{
+	//---- うるさく話す(15秒間隔)
+	aitalkinterval = 15
+	<<"
+	メ１４１：いくら電話に慣れているからって、うるさいくらい喋るなんてきついわ。
+	イ１０：頑張れば、やかましいオバサンになれるぞ。
+	メ１７１：……電池、抜かれたいみたいね。
+	イ１００４：冗談だよ。
+	">>
+}
+
+Menu_TALKNORMAL
+{
+	//---- ふつうに話す(3分間隔)
+	aitalkinterval = 180
+	<<"
+	メ０６：ふつうね、ふつう。心がけるわ。
+	イ１０：普通でない二人組が普通の喋りか。
+	メ１７１：普通でないのはあなただけでしょ。
+	">>
+}
+
+Menu_TALKPOOR
+{
+	//---- 静かに話す(5分間隔)
+	aitalkinterval = 300
+	<<"
+	メ１５３：たまにはゆったりと喋るのもいいわね。
+	イ１０：いつも電話をかけてばかりだからな。
+	イ　　：それもたまにはいいだろう。
+	">>
+}
+
+Menu_TALKNONE
+{
+	//---- 話さない
+	aitalkinterval = 0
+	<<"
+	メ０７：あら、喋るなって、誰に言っているのかしら？
+	イ１０：いいじゃないか。しばらく静かにしていよう。
+	メ０４：仕方ないわね……。
+	">>
+}
+
+//---- ヘッドライン
+Menu_CANCEL_NOTALK : void
+{
+}
+
+Menu_TELLNAME
+{
+	名前入力起動('メニュー')
+}
+
+名前入力開くメニュー
+{
+	<<"
+	メ０５：そう、じゃあ、また名前を教えて。
+	イ１０：敬称はなしでお願いする。
+	">>
+}
+
+名前入力空欄メニュー
+{
+	if 名前入力空欄カウント <= 1 {
+		<<"
+		メ０７：名義変更するんじゃなかったの？
+		イ１０：怒り出す前に、ちゃんと教えておいたほうがいいぞ。
+		">>
+	}
+	else {
+		<<"
+		メ１７１：そろそろ、ちゃんと教えてもらってもいいと思うんだけど。
+		イ１００４：……ほら、言わんこっちゃない。
+		">>
+	}
+}
+
+名前入力敬称メニュー
+{
+	<<"
+	イ１００４：敬称はなしで、と言ったはずなんだが……
+	メ１５４：まあ、いいじゃない。
+	メ　　　：じゃあ、なんて呼べばいい？
+	">>
+}
+
+名前入力終了メニュー
+{
+	<<"
+	メ１５４：わかったわ。（ユーザー）ね。
+	イ１０：改めて、よろしく頼む。
+	">>
+}
+
+//------------------------------------------------------------------------------
+// 右クリックメニュー
+//------------------------------------------------------------------------------
+右クリック0 : void
+{
+	right_click_side = 0
+}
+
+右クリック1 : void
+{
+	right_click_side = 1
+}
+
+On_menu.background.bitmap.filename {
+	if right_click_side == 0 {
+		'image/menu_fg.png'
+	}
+	else {
+		'image/menu_bg.png'
+	}
+}
+On_menu.foreground.bitmap.filename {
+	if right_click_side == 0 {
+		'image/menu_bg.png'
+	}
+	else {
+		'image/menu_fg.png'
+	}
+}
+On_menu.sidebar.bitmap.filename {
+	if right_click_side == 0 {
+		'image/menu_sb1.png'
+	}
+	else {
+		'image/menu_sb2.png'
+	}
+}
+
+On_menu.background.font.color.r {
+	if right_click_side == 0 {
+		0
+	}
+	else {
+		255
+	}
+}
+On_menu.background.font.color.g {
+	if right_click_side == 0 {
+		0
+	}
+	else {
+		255
+	}
+}
+On_menu.background.font.color.b {
+	if right_click_side == 0 {
+		0
+	}
+	else {
+		255
+	}
+}
+
+On_menu.foreground.font.color.r {
+	if right_click_side == 0 {
+		255
+	}
+	else {
+		0
+	}
+}
+On_menu.foreground.font.color.g {
+	if right_click_side == 0 {
+		255
+	}
+	else {
+		0
+	}
+}
+On_menu.foreground.font.color.b {
+	if right_click_side == 0 {
+		255
+	}
+	else {
+		0
+	}
+}
+
+On_menu.separator.color.r {
+	127
+}
+On_menu.separator.color.g {
+	127
+}
+On_menu.separator.color.b {
+	127
+}
+
+On_menu.background.alignment {
+	'righttop'
+}
+On_menu.foreground.alignment {
+	'righttop'
+}
+On_menu.sidebar.alignment {
+	'bottom'
+}
+
+On_menu.disable.font.color.r {
+	if right_click_side == 0 {
+		160
+	}
+	else {
+		80
+	}
+}
+On_menu.disable.font.color.g {
+	if right_click_side == 0 {
+		160
+	}
+	else {
+		80
+	}
+}
+On_menu.disable.font.color.b {
+	if right_click_side == 0 {
+		160
+	}
+	else {
+		80
+	}
+}

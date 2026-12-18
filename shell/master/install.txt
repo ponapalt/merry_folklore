@@ -1,0 +1,5 @@
+Charset,Shift_JIS
+type,shell
+name,メリー・フォークロア
+directory,merry
+refresh,1

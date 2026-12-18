@@ -1,0 +1,6 @@
+windowposition.x,0
+windowposition.y,0
+
+font.color.r,255
+font.color.g,255
+font.color.b,255

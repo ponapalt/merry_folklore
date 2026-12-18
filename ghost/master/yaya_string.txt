@@ -1,0 +1,177 @@
+//******************************************************************************
+// YAYA　ゴーストテンプレート
+// 文字列リソース辞書
+//******************************************************************************
+
+//------------------------------------------------------------------------------
+//ユーザー名
+//------------------------------------------------------------------------------
+On_username
+{
+	username
+}
+
+//------------------------------------------------------------------------------
+//ネットワーク更新の基準位置となるURL
+//必ずここは変えてね！更新しないならまるごと削除。
+//------------------------------------------------------------------------------
+On_homeurl
+{
+	"http://ms.shillest.net/ghost/merry_folklore/"
+}
+
+//------------------------------------------------------------------------------
+//ポータルサイトのボタンキャプション
+//------------------------------------------------------------------------------
+On_portalrootbutton.caption
+{
+	"ポータル"
+}
+
+//------------------------------------------------------------------------------
+//ポータルサイトのリスト
+//------------------------------------------------------------------------------
+ポータルサイト : array
+{
+	"SSP BUGTRAQ      | http://ssp.shillest.net/         | "
+	"整備班           | http://ms.shillest.net/          | "
+	"-              |"
+	"Yet Another AYA     | http://code.google.com/p/yaya-shiori/ | "
+	"里々/整備班カスタム | http://code.google.com/p/satoriya-shiori/ | "
+	"華和梨              | http://kawari.sourceforge.net/            | "
+	"-              |"
+	"文屋                   | http://emily.shillest.net/ayaya/            | "
+	"Disc-2 ゴースト制作    | http://disc2.s56.xrea.com/manual/            | "
+	"CROW・SSPリファレンス  | http://crow.aqrs.jp/reference/all/            | "
+	"大八洲.NET データベース| http://www.ooyashima.net/db/            | "
+	"駄でべろぱの小ネタWiki | http://emily.nanika.jp/specwiki/            | "
+	"-              |"
+	"GHOST/BALLOON TOWN | http://ghosttown.mikage.jp/            | "
+	"Disc-2+Sidebar | http://navi.sakuraweb.com/            | "
+	"SiReFaSo | http://sirefaso.appspot.com/            | "
+	"-              |"
+	"配布ページ | http://ssp.shillest.net/ghost-merry.html            | "
+}
+
+//------------------------------------------------------------------------------
+//本体側おすすめサイトのボタンキャプション
+//------------------------------------------------------------------------------
+On_recommendrootbutton.caption
+{
+	"メリーさんのブックマーク"
+	"よく行くところ"
+}
+
+//------------------------------------------------------------------------------
+//本体側おすすめサイトのリスト
+//------------------------------------------------------------------------------
+おすすめ0 : array
+{
+	"メリーさんの電話 | http://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%95%E3%82%93%E3%81%AE%E9%9B%BB%E8%A9%B1 | "
+	"メリーさんのひつじ              | http://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%95%E3%82%93%E3%81%AE%E3%81%B2%E3%81%A4%E3%81%98 | "
+	"-              |"
+	"Algonquins | http://www.algonquins.co.jp/ | "
+	"alice auaa | http://www.alice-auaa.co.jp/ | "
+	"Angelic Pretty | http://www.angelicpretty.com/ | "
+	"ATELIER BOZ | http://www.boz.ne.jp/ | "
+	"ATELIER-PIERROT | http://www.atelier-pierrot.jp/ | "
+	"BABY，THE STARS SHINE BRIGHT | http://www.babyssb.co.jp/ | "
+	"Doris | http://www.d0ris.com/ | "
+	"excentrique | http://www.excentrique.biz/ | "
+	"Fairy wish | http://fairy-wish.com/ | "
+	"h.NAOTO | http://www.hnaoto.com/ | "
+	"Heart E | http://www.hearte.co.jp/ | "
+	"Innocent World | http://innocent-w.jp/ | "
+	"Jesus Diamante | http://www.jesusdiamante.com/ | "
+	"Juliette et Justine | http://www.juliette-et-justine.com/ | "
+	"KAWAIKO | http://www.kawaikoparis.com/ | "
+	"Lumiebre | http://www.lumiebre.jp/ | "
+	"MARBLE | http://marble.girly.jp/ | "
+	"Mary Magdalene | http://www.marymagdalene.jp/ | "
+	"MAXICIMAM | http://www.maxicimam.com/ | "
+	"metamorphose temps de fille | http://www.metamorphose.gr.jp/ | "
+	"MIHO MATSUDA | http://mihomatsuda.jp/ | "
+	"MILK | http://www.milk-web.net/ | "
+	"Mille Fleurs | http://www.millefleurs-noirs.com/ | "
+	"Princess Doll | http://www.princessdoll.biz/ | "
+	"PUTUMAYO | http://www.putumayo-home.com/ | "
+	"Victorian Maiden | http://www.victorianmaiden.com/ | "
+	"VISIBLE | http://www.visible-web.jp/index.html | "
+	"Vivienne Westwood | http://www.viviennewestwood-tokyo.com/top/CSfIndex.jsp | "
+
+}
+
+//------------------------------------------------------------------------------
+//kero側おすすめサイトのボタンキャプション
+//------------------------------------------------------------------------------
+On_kero.recommendbuttoncaption
+{
+	"デンワ仮面のおすすめ"
+}
+
+//------------------------------------------------------------------------------
+//kero側おすすめサイトのリスト
+//------------------------------------------------------------------------------
+おすすめ1 : array
+{
+	"イエデ○ワ製品ページ | http://www.willcom-inc.com/ja/lineup/wx/02a/index.html | "
+	"イ○デンワ購入 | https://store.willcom-inc.com/ec/faces/cmdprdw005927/?pcode=800 | "
+	"-              |"
+	"WILLC○M | http://www.willcom-inc.com/ja/index.html | "
+	"エ○ビット | http://www.abit.co.jp/ | "
+	"-              |"
+	"旅するイエ○ンワ | http://togetter.com/li/224323 | "
+	"-              |"
+	"洋服の青山 | http://www.y-aoyama.jp/ | "
+	"AOKI | http://www.aoki-style.com/ | "
+	"ORIHICA | http://www.orihica.com/ | "
+	"はるやま | http://www.haruyama.jp/ | "
+	"コナカ | http://www.konaka.co.jp/ | "
+	"TAKEO KIKUCHI | http://www.world.co.jp/takeokikuchi/ | "
+	"スーツカンパニー | http://www.uktsc.com/? | "
+	"Paul Smith | http://www.paulsmith.co.uk/ | "
+	"Ermenegildo Zegna | http://www.zegna.com/ | "
+	"dunhill | http://www.dunhill.com/ | "
+	"BURBERRY BLACK LABEL | http://www.burberry-blacklabel.com/ | "
+	"ARMANI | http://www.armani.com/ | "
+	"VERSACE | http://www.versace.com/ | "
+	"TOM FORD | http://www.tomford.com/ | "
+	"BALENCIAGA | http://www.balenciaga.com/ | "
+	"Hardy Amies | http://www.balenciaga.com/ | "
+	"CERRUTI | http://cerruti.com/ | "
+	"Calvin Klein | http://explore.calvinklein.com/ | "
+}
+
+//------------------------------------------------------------------------------
+//ネットワーク更新ボタンのキャプション
+//------------------------------------------------------------------------------
+On_updatebutton.caption
+{
+	"ネットワーク更新"
+}
+
+//------------------------------------------------------------------------------
+//readmeボタンのキャプション
+//------------------------------------------------------------------------------
+On_readmebutton.caption
+{
+	"read me..."
+}
+
+//------------------------------------------------------------------------------
+//消滅指示ボタンのキャプション
+//------------------------------------------------------------------------------
+On_vanishbutton.caption
+{
+	"いいかげん出てけ"
+}
+
+//------------------------------------------------------------------------------
+//消滅指示ボタン表示切り替え
+//------------------------------------------------------------------------------
+On_vanishbutton.visible
+{
+	//---- "0"で非表示、それ以外で表示
+	"1"
+}
+

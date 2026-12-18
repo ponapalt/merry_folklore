@@ -1,0 +1,7 @@
+charset, Shift_JIS
+type,ghost
+name,ƒƒŠ[‚³‚ñ‚Ì“d˜b
+directory,merry_folklore
+
+balloon.directory,merry_denwa
+balloon.source.directory,merry_denwa
