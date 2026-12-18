@@ -1,8 +1,9 @@
+charset,UTF-8
 type,balloon
-name,ƒƒŠ[‚³‚ñ‚Æ“d˜b
+name,ãƒ¡ãƒªãƒ¼ã•ã‚“ã¨é›»è©±
 id,B_tenplate
 craftman,Bohshiya,C.Ponapalt
-craftmanw,–Xq‰®/‚Û‚È@‚Î‚®‚Æ‚ç
+craftmanw,å¸½å­å±‹/ã½ãª@ã°ãã¨ã‚‰
 craftmanurl,http://mad-hatter.silk.to/
 
 homeurl,http://ms.shillest.net/ghost/merry-balloon/

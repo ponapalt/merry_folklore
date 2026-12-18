@@ -1,4 +1,5 @@
+charset,UTF-8
 type,balloon
-name,ƒƒŠ[‚³‚ñ‚Æ“d˜b
+name,ãƒ¡ãƒªãƒ¼ã•ã‚“ã¨é›»è©±
 directory,merry_denwa
 refresh,1
