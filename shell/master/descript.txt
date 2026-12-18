@@ -1,8 +1,8 @@
-charset,Shift_JIS
+charset,UTF-8
 craftman,Bohshiya
-name,ƒƒŠ[EƒtƒH[ƒNƒƒA
+name,ãƒ¡ãƒªãƒ¼ãƒ»ãƒ•ã‚©ãƒ¼ã‚¯ãƒ­ã‚¢
 type,shell
-craftmanw,–Xq‰®
+craftmanw,å¸½å­å±‹
 craftmanurl,http://mad-hatter.sakura.ne.jp/
 
 sakura.balloon.offsetx,80
@@ -18,24 +18,24 @@ seriko.use_self_alpha,0
 seriko.paint_transparent_region_black,0
 
 
-//’…‚¹‘Ö‚¦’è‹`
-sakura.bindgroup300.name,ƒAƒNƒZƒTƒŠ,ƒTƒ“ƒ^–X,
+//ç€ã›æ›¿ãˆå®šç¾©
+sakura.bindgroup300.name,ã‚¢ã‚¯ã‚»ã‚µãƒª,ã‚µãƒ³ã‚¿å¸½,
 sakura.bindgroup300.default,0
 
-sakura.bindgroup310.name,Šá‹¾,’ƒF,
+sakura.bindgroup310.name,çœ¼é¡,èŒ¶è‰²,
 sakura.bindgroup310.default,0
-sakura.bindgroup311.name,Šá‹¾,ÔF,
+sakura.bindgroup311.name,çœ¼é¡,èµ¤è‰²,
 sakura.bindgroup311.default,0
-sakura.bindgroup312.name,Šá‹¾,ŠÛ‰‚È‚µ,
+sakura.bindgroup312.name,çœ¼é¡,ä¸¸ç¸ãªã—,
 sakura.bindgroup312.default,0
 
-sakura.bindoption0.group,ƒAƒNƒZƒTƒŠ,multiple
+sakura.bindoption0.group,ã‚¢ã‚¯ã‚»ã‚µãƒª,multiple
 
 sakura.menu,auto
 
-kero.bindgroup400.name,ƒAƒNƒZƒTƒŠ,ƒTƒ“ƒ^ƒJƒ‰[,
+kero.bindgroup400.name,ã‚¢ã‚¯ã‚»ã‚µãƒª,ã‚µãƒ³ã‚¿ã‚«ãƒ©ãƒ¼,
 kero.bindgroup400.default,0
 
-kero.bindoption0.group,ƒAƒNƒZƒTƒŠ,multiple
+kero.bindoption0.group,ã‚¢ã‚¯ã‚»ã‚µãƒª,multiple
 
 kero.menu,auto

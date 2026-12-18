@@ -1,5 +1,5 @@
-Charset,Shift_JIS
+Charset,UTF-8
 type,shell
-name,メリー・フォークロア
+name,繝｡繝ｪ繝ｼ繝ｻ繝輔か繝ｼ繧ｯ繝ｭ繧｢
 directory,merry
 refresh,1

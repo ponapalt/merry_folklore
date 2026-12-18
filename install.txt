@@ -1,6 +1,6 @@
-charset, Shift_JIS
+charset,UTF-8
 type,ghost
-name,ƒƒŠ[‚³‚ñ‚Ì“d˜b
+name,ãƒ¡ãƒªãƒ¼ã•ã‚“ã®é›»è©±
 directory,merry_folklore
 
 balloon.directory,merry_denwa

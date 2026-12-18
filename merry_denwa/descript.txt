@@ -1,4 +1,5 @@
 charset,UTF-8
+readme.charset,UTF-8
 type,balloon
 name,メリーさんと電話
 id,B_tenplate

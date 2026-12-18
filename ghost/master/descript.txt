@@ -1,13 +1,14 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 
-name,ƒƒŠ[‚³‚ñ‚Ì“d˜b
+name,ãƒ¡ãƒªãƒ¼ã•ã‚“ã®é›»è©±
 type,ghost
 craftman,[SSPBT/GL09]Team Merry=san Telephone
-craftmanw,[SSPBT/GL09]Team ‚ ‚È‚½‚Ì‰æ–Ê‚É‹‚é‚Ì
+craftmanw,[SSPBT/GL09]Team ã‚ãªãŸã®ç”»é¢ã«å±…ã‚‹ã®
 craftmanurl,http://ssp.shillest.net/
 
-sakura.name,ƒƒŠ[
-kero.name,ƒfƒ“ƒ‰¼–Ê
+sakura.name,ãƒ¡ãƒªãƒ¼
+kero.name,ãƒ‡ãƒ³ãƒ¯ä»®é¢
 
 sstp.allowunspecifiedsend,1
 
