@@ -3,9 +3,12 @@
 //------------------------------------------------------------------------------
 dic, yaya_config.txt		// YAYA:設定辞書。必ず最初に指定すること。
 
-dic, system/yaya_shiori3.dic, UTF-8
-dic, system/yaya_optional.dic, UTF-8
-//dic, system/yaya_compatible.dic, UTF-8
+// yaya-dic (submodule: ghost/master/system). config.dic is not read: yaya_config.txt above has the settings of this ghost.
+// compatible.dic is not read (it was not read before). lint.dic is for the static check (scripts/lint.ps1 of ukagaka-developer).
+dic, system/yaya_base/shiori3.dic, UTF-8
+dic, system/yaya_base/optional.dic, UTF-8
+//dic, system/yaya_base/compatible.dic, UTF-8
+dic, system/yaya_base/lint.dic, UTF-8
 
 //------------------------------------------------------------------------------
 //実行ログ
