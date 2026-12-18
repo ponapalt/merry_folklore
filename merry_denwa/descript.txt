@@ -7,7 +7,7 @@ craftman,Bohshiya,C.Ponapalt
 craftmanw,帽子屋/ぽな@ばぐとら
 craftmanurl,http://mad-hatter.silk.to/
 
-homeurl,http://ms.shillest.net/ghost/merry-balloon/
+homeurl,https://ponadocs.shillest.net/merry_folklore/merry_denwa/
 
 origin.x,30
 origin.y,32

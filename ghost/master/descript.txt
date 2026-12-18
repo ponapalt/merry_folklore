@@ -18,4 +18,4 @@ balloon,merry_denwa
 
 shiori,yaya.dll
 
-homeurl,http://ms.shillest.net/ghost/merry_folklore/
+homeurl,https://ponadocs.shillest.net/merry_folklore/

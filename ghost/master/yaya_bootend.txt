@@ -304,7 +304,7 @@ OnBalloonBootTimeCheck.InstallBalloon
 {
 	バルーンインストール処理中 = 1
 	
-	"\h\s[5]\![execute,install,url,http://ms.shillest.net/ghost/merry-balloon.nar]わかった。\w5ちょっと待って。"
+	"\h\s[5]\![execute,install,url,https://ponadocs.shillest.net/merry_folklore/merry_denwa/merry_denwa.nar]わかった。\w5ちょっと待って。"
 }
 
 OnBalloonBootTimeCheck.NotInstallBalloon
