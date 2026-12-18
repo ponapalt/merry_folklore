@@ -1,0 +1,15 @@
+# files made by the build (references/workflows/pages.md of ukagaka-developer)
+updates2.dau
+updates.txt
+*.nar
+/build/
+
+# made while the ghost runs
+profile/
+yaya_variable.cfg
+ssp_shiori_log.txt
+*.yaya-dic-new
+
+# made by SSP and Windows
+_cache.spx
+Thumbs.db

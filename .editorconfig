@@ -1,0 +1,22 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+
+[*.{dic,txt}]
+indent_style = tab
+
+[*.{ps1,cs}]
+indent_style = space
+indent_size = 4
+
+[*.{json,yml,yaml,lua,md}]
+indent_style = space
+indent_size = 2
+
+# Everything is UTF-8 except these: the data files of the game "mop" (ghost/master/mop), which are read by something other
+# than SSP and whose charset is unknown. EditorConfig has no Shift_JIS, so the charset is left unset.
+# Do not convert them to UTF-8 by hand or with a tool that assumes UTF-8 (see GHOST.md).
+[ghost/master/mop/*.txt]
+charset = unset
