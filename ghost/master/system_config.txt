@@ -1,7 +1,7 @@
 //------------------------------------------------------------------------------
-//ƒVƒXƒeƒ€«‘
+//ã‚·ã‚¹ãƒ†ãƒ è¾æ›¸
 //------------------------------------------------------------------------------
-dic, yaya_config.txt		// YAYA:İ’è«‘B•K‚¸Å‰‚Éw’è‚·‚é‚±‚ÆB
+dic, yaya_config.txt		// YAYA:è¨­å®šè¾æ›¸ã€‚å¿…ãšæœ€åˆã«æŒ‡å®šã™ã‚‹ã“ã¨ã€‚
 
 // yaya-dic (submodule: ghost/master/system). config.dic is not read: yaya_config.txt above has the settings of this ghost.
 // compatible.dic is not read (it was not read before). lint.dic is for the static check (scripts/lint.ps1 of ukagaka-developer).
@@ -11,10 +11,10 @@ dic, system/yaya_base/optional.dic, UTF-8
 dic, system/yaya_base/lint.dic, UTF-8
 
 //------------------------------------------------------------------------------
-//ÀsƒƒO
-//ÀsƒƒO‚ğayame.log‚É‹L˜^‚µ‚Ü‚·BŠJ”­‚É‚Í‹L˜^‚µ‚Ä‚¨‚¢‚½‚Ù‚¤‚ª—Ç‚¢‚Å‚·B
+//å®Ÿè¡Œãƒ­ã‚°
+//å®Ÿè¡Œãƒ­ã‚°ã‚’ayame.logã«è¨˜éŒ²ã—ã¾ã™ã€‚é–‹ç™ºæ™‚ã«ã¯è¨˜éŒ²ã—ã¦ãŠã„ãŸã»ã†ãŒè‰¯ã„ã§ã™ã€‚
 //------------------------------------------------------------------------------
 // log, ayame.log	
-ignoreiolog, ID: OnSecondChange //OnSecondChange–³‹
-ignoreiolog, ID: OnMouse        //OnMouseŒn–³‹
+ignoreiolog, ID: OnSecondChange //OnSecondChangeç„¡è¦–
+ignoreiolog, ID: OnMouse        //OnMouseç³»ç„¡è¦–
 

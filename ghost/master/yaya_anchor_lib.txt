@@ -1,9 +1,9 @@
 /*===========================================================
-	�����A���J�[�R�[�h�i���C�u�������j
+	自動アンカーコード（ライブラリ部）
 ===========================================================*/
 
 /*-----------------------------------------------------------
-	�A���J�[�����u��
+	アンカー自動置換
 -----------------------------------------------------------*/
 OnTranslateInternal.ANCHOR
 {
@@ -12,8 +12,8 @@ OnTranslateInternal.ANCHOR
 		return
 	}
 
-	//�劇�ʁ��^�O�p�����[�^�̓����͖���
-	//���̂ւ�ق�Ƃ͂����Ɖ�͂��Ȃ��Ɓc�c
+	//大括弧＝タグパラメータの内側は無視
+	//このへんほんとはちゃんと解析しないと……
 	_resarr = RE_SPLIT(_argv[0],'\\_*[0-9a-z!?]\[.+?\]')
 	_restok = RE_GETSTR()
 	
@@ -35,7 +35,7 @@ OnTranslateInternal.ANCHOR
 		_text += _resarr[_i]
 	}
 	
-	//�ʏ�A���J�[
+	//通常アンカー
 	_resarr = SPLIT(_text,'<<++&&##')
 	
 	_n = ARRAYSIZE(_resarr)
@@ -47,11 +47,11 @@ OnTranslateInternal.ANCHOR
 		_work = SPLIT(_resarr[_i],'|',2)
 		_word = AnchorWordList[TOINT(_work[0])]
 		
-		_text += '\_a[OnAnchorWordExec,' + �G�X�P�[�v(_word) + ']' + _word + '\_a'
+		_text += '\_a[OnAnchorWordExec,' + エスケープ(_word) + ']' + _word + '\_a'
 		_text += _work[1]
 	}
 	
-	//�ȈՃA���J�[
+	//簡易アンカー
 	_resarr = SPLIT(_text,'>>&&++##')
 	
 	_n = ARRAYSIZE(_resarr)
@@ -66,7 +66,7 @@ OnTranslateInternal.ANCHOR
 		_text += _work[1]
 	}
 	
-	//�u�߂�v���`�F�b�N
+	//「戻る」時チェック
 	if STRSTR(_text,'OnAnchorWordExec',0) >= 0 {
 		if STRSTR(_text,'OnAnchorWordReturn',0) < 0 {
 			LastAnchorWordScript = IARRAY
@@ -79,8 +79,8 @@ OnTranslateInternal.ANCHOR
 
 OnSystemLoad.ANCHOR
 {
-	//�ʏ�A���J�[
-	AnchorWordList = GETFUNCLIST('�A���J�[����F')
+	//通常アンカー
+	AnchorWordList = GETFUNCLIST('アンカー解説：')
 	_n = ARRAYSIZE(AnchorWordList)
 	for _i = 0 ; _i < _n ; _i++ {
 		AnchorWordList[_i] = SUBSTR(AnchorWordList[_i],7,STRLEN(AnchorWordList[_i])-7)
@@ -88,9 +88,9 @@ OnSystemLoad.ANCHOR
 	AnchorWordList = ASORT('string,descending,length',AnchorWordList);
 	LastAnchorWordScript = IARRAY
 	
-	//�ȈՃA���J�[
+	//簡易アンカー
 	SimpleAnchorWordList = IARRAY
-	_a = SPLIT(�ȈՃA���J�[���X�g,CHR(0xd,0xa))
+	_a = SPLIT(簡易アンカーリスト,CHR(0xd,0xa))
 	_n = ARRAYSIZE(_a)
 	_c1 = CHR(1)
 	for _i = 0 ; _i < _n ; _i++ {
@@ -115,9 +115,9 @@ OnSystemUnload.ANCHOR
 	ERASEVAR('SimpleAnchorWordList','SimpleAnchorWordListTo')
 }
 
-�o���[���c�[���`�b�vOnAnchorWordExec //AYALILITH�p
+バルーンツールチップOnAnchorWordExec //AYALILITH用
 {
-	_fn = '�A���J�[�T�v�F' + reference[2]
+	_fn = 'アンカー概要：' + reference[2]
 	if ISFUNC(_fn) {
 		_v = EVAL(_fn)
 		_va = SPLIT(_v,'|',2)
@@ -128,23 +128,23 @@ OnSystemUnload.ANCHOR
 On_balloon_tooltip
 {
 	if reference[1] == 'OnAnchorWordExec' {
-		�o���[���c�[���`�b�vOnAnchorWordExec
+		バルーンツールチップOnAnchorWordExec
 	}
 }
 
 /*-----------------------------------------------------------
-	�P���������p
+	単語解説処理用
 -----------------------------------------------------------*/
 OnLib.AnchorWordSelect
 {
-	_txt = REPLACE(EVAL('�A���J�[����F' + reference[0] + '(reference[0])'),'\e','')
-	�A���J�[�P����(reference[0],_txt,'�A���J�[�P�ꃊ�X�g�\��')
+	_txt = REPLACE(EVAL('アンカー解説：' + reference[0] + '(reference[0])'),'\e','')
+	アンカー単語解説(reference[0],_txt,'アンカー単語リスト表示')
 }
 
 OnAnchorWordExec
 {
-	_txt = REPLACE(EVAL('�A���J�[����F' + reference[0] + '(reference[0])'),'\e','')
-	�A���J�[�P����(reference[0],_txt,'OnAnchorWordReturn')
+	_txt = REPLACE(EVAL('アンカー解説：' + reference[0] + '(reference[0])'),'\e','')
+	アンカー単語解説(reference[0],_txt,'OnAnchorWordReturn')
 }
 
 OnAnchorWordReturn
@@ -155,9 +155,9 @@ OnAnchorWordReturn
 }
 
 /*-----------------------------------------------------------
-	�P�ꃊ�X�g�쐬
+	単語リスト作成
 -----------------------------------------------------------*/
-�A���J�[�P�ꃊ�X�g�\��
+アンカー単語リスト表示
 {
 	reference[0] = '0'
 	OnAnchorWordListView
@@ -173,7 +173,7 @@ OnAnchorWordListView
 		AnchorWordSortedList = IARRAY
 		_val = ''
 		for _i = 0 ; _i < _n ; _i++ {
-			_fn = '�A���J�[�T�v�F' + _wa[_i]
+			_fn = 'アンカー概要：' + _wa[_i]
 			if ISFUNC(_fn) {
 				_val_a = SPLIT(EVAL(_fn),'|',2)
 				_val = _val_a[0]
@@ -192,8 +192,8 @@ OnAnchorWordListView
 	_n = ARRAYSIZE(AnchorWordSortedList)
 
 	_page_num = 0
-	if ISFUNC('�A���J�[�P�ꃊ�X�g�y�[�W�P�ꐔ') {
-		_page_num = TOINT(EVAL('�A���J�[�P�ꃊ�X�g�y�[�W�P�ꐔ'))
+	if ISFUNC('アンカー単語リストページ単語数') {
+		_page_num = TOINT(EVAL('アンカー単語リストページ単語数'))
 	}
 	if _page_num <= 0 {
 		_page_num = 8
@@ -221,7 +221,7 @@ OnAnchorWordListView
 	_page_first_text = ''
 	_page_last_text = ''
 	
-	_is_menu = ISFUNC('���j���[')
+	_is_menu = ISFUNC('メニュー')
 	for _i = (_page_cur*_page_num) ; _i < _page_last ; _i++ {
 		_v = SPLIT(AnchorWordSortedList[_i],_c1)
 		
@@ -231,7 +231,7 @@ OnAnchorWordListView
 		}
 		
 		if _is_menu {
-			_txt_list += ���j���[(_v[1],'OnLib.AnchorWordSelect',_v[1]) + '\n'
+			_txt_list += メニュー(_v[1],'OnLib.AnchorWordSelect',_v[1]) + '\n'
 		}
 		else {
 			_txt_list += '\q[' + _v[1] + ',OnLib.AnchorWordSelect,' + _v[1] + ']\n'
@@ -244,7 +244,7 @@ OnAnchorWordListView
 		_txt += '\n'
 	}
 	
-	_txt += "\n[half][%(_page_first_text)�`%(_page_last_text)] "
+	_txt += "\n[half][%(_page_first_text)～%(_page_last_text)] "
 	_pager = ''
 	for _i = 0 ; _i < _page_max ; _i++ {
 		_page_text = TOSTR(_i)
@@ -261,6 +261,6 @@ OnAnchorWordListView
 	_txt += _pager
 	_txt += '\n'
 	
-	�A���J�[�P�ꃊ�X�g(_txt)
+	アンカー単語リスト(_txt)
 }
 
