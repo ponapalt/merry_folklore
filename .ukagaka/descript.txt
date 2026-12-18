@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,メリーさんの電話
+uuid,oKN9TZPAOdTxaSMrUc2dzQ==
+sakura.name,メリー
+kero.name,デンワ仮面
+has_terms,0
+craftman,[SSPBT/GL09]Team Merry=san Telephone
+craftmanurl,https://github.com/ponapalt/merry_folklore
+homeurl,https://ponadocs.shillest.net/merry_folklore/
+languages,Japanese
+tags,all-ages,original,female,non-human,comedy,horror,dressup

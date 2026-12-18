@@ -19,3 +19,4 @@ balloon,merry_denwa
 shiori,yaya.dll
 
 homeurl,https://ponadocs.shillest.net/merry_folklore/
+metainfo,https://ponadocs.shillest.net/merry_folklore/.ukagaka/
